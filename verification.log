@@ -1,0 +1,40 @@
+Verification performed 2026-12-25 (all runs nice -n 10):
+
+1. External control / prior frontier: census726 --N 10000000 (block 1000000 and,
+   in a clean copy, block 3000000) reproduces the July 2026 erdosproblemaday
+   report's exhaustive table for 100 <= n <= 10^7 exactly at the printed
+   precision: decade minima/maxima witnesses 121/284, 1431/5354, 13212/16673,
+   208981/304259, 1170730/2799299; aggregate enclosure
+   [0.186983692768729, 1.279093886287754] (report: outward-rounded
+   [0.186983692768728, 1.279093886287755]); endpoint R(10^7) enclosure
+   [0.676052951740171, 0.676052952059766] (report:
+   [0.676052951740170, 0.676052952059766]); selected-interval count
+   24,727,110, identical to the report; primes 664,579, largest 9,999,991.
+
+2. Independent literal implementation (direct726.c): for each witness/endpoint
+   n in {121,284,1431,5354,13212,16673,208981,304259,1170730,2799299,
+   10000000,33109155,70055123,100000000,99999989,50000000,12345678} it loops
+   over primes p<=n testing 2*(n mod p)>p literally and recomputes the exact
+   integers A, sel, B, K and the enclosure. All match census.log; e.g.
+   n=33109155: A=591497482062293 sel=800700 B=3113100322079626 K=2037929
+   R in [0.380005409706775,0.380005410469945], direct R=0.380005410087999.
+   n=70055123: A=2005589453222180 sel=1617996 B=3155468726305884 K=4121105
+   R in [1.271183221613348,1.271183224299056], direct R=1.271183222956386.
+   n=100000000: R in [0.644531476334539,0.644531478928577].
+
+3. Independent Python literal check (verify726.py): census726 --N 2000 --dump
+   compared against a from-definition Python recomputation for every
+   n=0..2000: mismatches=0. VERIFY726 OK.
+
+4. Negative controls (must differ, and do):
+   - Python perturbed condition 2*(n mod p)<p: differs at 1901 of n in [100,2000].
+   - Including p=2 as if it could contribute (odd n): differs at 950 values.
+   - Non-strict 2*(n mod p)>=p: differs at 950 values.
+   - census726 --perturb-interval-end (interval length +1) at N=10^6 changes
+     aggregate extrema from min witness 121 / max witness 16673 to
+     157 / 1880, so the census is sensitive to the interval endpoints.
+
+5. Clean-copy test: sources copied to a fresh directory, recompiled with
+   gcc -O2, rerun at N=10^7 with a different block size (3,000,000) giving
+   identical aggregate/control extrema; dump+verify and direct witness checks
+   rerun there with the same results.

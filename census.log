@@ -1,0 +1,87 @@
+N=100000000 block=10000000 Q=1000000000000000 primes=5761455 largest_prime=99999989 perturb=0
+endpoint n=100 R_in_[0.238498005155944,0.238498005155953] S_approx=0.214984153055 S/(0.5loglogn)_approx=0.281544029821 A=214984153055490 sel=6 B=1802817201048859 K=23
+endpoint n=1000 R_in_[0.626317956824491,0.626317956824599] S_approx=0.688348527094 S/(0.5loglogn)_approx=0.712338398273 A=688348527094435 sel=67 B=2198080127175006 K=166
+endpoint n=10000 R_in_[0.583591102005925,0.583591102006611] S_approx=0.724545845477 S/(0.5loglogn)_approx=0.652647928583 A=724545845476585 sel=493 B=2483059947232953 K=1227
+endpoint n=100000 R_in_[0.683125736035792,0.683125736041026] S_approx=0.924020524246 S/(0.5loglogn)_approx=0.756318177825 A=924020524246042 sel=3804 B=2705272179042461 K=9590
+endpoint n=1000000 R_in_[0.528553993664358,0.528553993700165] S_approx=0.763054399033 S/(0.5loglogn)_approx=0.581199442977 A=763054399033291 sel=30949 B=2887328099528470 K=78496
+endpoint n=10000000 R_in_[0.676052951740171,0.676052952059766] S_approx=1.028090416004 S/(0.5loglogn)_approx=0.739648666207 A=1028090416003595 sel=261371 B=3041449380947541 K=664577
+endpoint n=100000000 R_in_[0.644531476334539,0.644531478928577] S_approx=1.023185737062 S/(0.5loglogn)_approx=0.702381927316 A=1023185737061807 sel=2261284 B=3174975227040770 K=5761453
+range decade_100_999 [100,999]
+  min_lower_enclosure = 0.186983692768729  (at n=121)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.186983692768741  (at n=121)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.224558456653043  (at n=284)
+  max_upper_enclosure = 1.224558456653107  (at n=284)
+  counts R<1/2: 254  R>1/2: 646  ambiguous_vs_1/2: 0
+  counts R<0.9: 783  R>1.1: 13  not_certified_outside_[0.9,1.1]: 104
+range decade_1000_9999 [1000,9999]
+  min_lower_enclosure = 0.230299851702373  (at n=1431)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.230299851702466  (at n=1431)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.242730419901419  (at n=5354)
+  max_upper_enclosure = 1.242730419902016  (at n=5354)
+  counts R<1/2: 1335  R>1/2: 7665  ambiguous_vs_1/2: 0
+  counts R<0.9: 7648  R>1.1: 121  not_certified_outside_[0.9,1.1]: 1231
+range decade_10000_99999 [10000,99999]
+  min_lower_enclosure = 0.309184441870330  (at n=13212)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.309184441871014  (at n=13212)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.271462264512781  (at n=16673)
+  max_upper_enclosure = 1.271462264514357  (at n=16673)
+  counts R<1/2: 6712  R>1/2: 83288  ambiguous_vs_1/2: 0
+  counts R<0.9: 75356  R>1.1: 1165  not_certified_outside_[0.9,1.1]: 13479
+range decade_100000_999999 [100000,999999]
+  min_lower_enclosure = 0.335856630097045  (at n=208981)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.335856630104674  (at n=208981)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.259567541482165  (at n=304259)
+  max_upper_enclosure = 1.259567541501464  (at n=304259)
+  counts R<1/2: 30168  R>1/2: 869832  ambiguous_vs_1/2: 0
+  counts R<0.9: 743434  R>1.1: 10115  not_certified_outside_[0.9,1.1]: 146451
+range decade_1000000_9999999 [1000000,9999999]
+  min_lower_enclosure = 0.361788955035395  (at n=1170730)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.361788955071468  (at n=1170730)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.279093886145721  (at n=2799299)
+  max_upper_enclosure = 1.279093886287754  (at n=2799299)
+  counts R<1/2: 122110  R>1/2: 8877890  ambiguous_vs_1/2: 0
+  counts R<0.9: 7345566  R>1.1: 91064  not_certified_outside_[0.9,1.1]: 1563370
+range decade_10000000_99999999 [10000000,99999999]
+  min_lower_enclosure = 0.380005409706775  (at n=33109155)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.380005410469945  (at n=33109155)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.271183221613348  (at n=70055123)
+  max_upper_enclosure = 1.271183224299056  (at n=70055123)
+  counts R<1/2: 437954  R>1/2: 89562046  ambiguous_vs_1/2: 0
+  counts R<0.9: 72682404  R>1.1: 821147  not_certified_outside_[0.9,1.1]: 16496449
+range decade_100000000_100000000 [100000000,100000000]
+  min_lower_enclosure = 0.644531476334539  (at n=100000000)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.644531478928577  (at n=100000000)
+  max_lower_enclosure (=lower bound for max R, witness) = 0.644531476334539  (at n=100000000)
+  max_upper_enclosure = 0.644531478928577  (at n=100000000)
+  counts R<1/2: 0  R>1/2: 1  ambiguous_vs_1/2: 0
+  counts R<0.9: 1  R>1.1: 0  not_certified_outside_[0.9,1.1]: 0
+range aggregate_100_N [100,100000000]
+  min_lower_enclosure = 0.186983692768729  (at n=121)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.186983692768741  (at n=121)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.279093886145721  (at n=2799299)
+  max_upper_enclosure = 1.279093886287754  (at n=2799299)
+  counts R<1/2: 598533  R>1/2: 99401368  ambiguous_vs_1/2: 0
+  counts R<0.9: 80855192  R>1.1: 923625  not_certified_outside_[0.9,1.1]: 18221084
+range control_100_1e7 [100,10000000]
+  min_lower_enclosure = 0.186983692768729  (at n=121)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.186983692768741  (at n=121)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.279093886145721  (at n=2799299)
+  max_upper_enclosure = 1.279093886287754  (at n=2799299)
+  counts R<1/2: 160579  R>1/2: 9839322  ambiguous_vs_1/2: 0
+  counts R<0.9: 8172788  R>1.1: 102478  not_certified_outside_[0.9,1.1]: 1724635
+range from_1e7_to_N [10000000,100000000]
+  min_lower_enclosure = 0.380005409706775  (at n=33109155)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.380005410469945  (at n=33109155)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.271183221613348  (at n=70055123)
+  max_upper_enclosure = 1.271183224299056  (at n=70055123)
+  counts R<1/2: 437954  R>1/2: 89562047  ambiguous_vs_1/2: 0
+  counts R<0.9: 72682405  R>1.1: 821147  not_certified_outside_[0.9,1.1]: 16496449
+range new_1e7_exclusive_to_N [10000001,100000000]
+  min_lower_enclosure = 0.380005409706775  (at n=33109155)
+  min_upper_enclosure (=upper bound for min R, witness) = 0.380005410469945  (at n=33109155)
+  max_lower_enclosure (=lower bound for max R, witness) = 1.271183221613348  (at n=70055123)
+  max_upper_enclosure = 1.271183224299056  (at n=70055123)
+  counts R<1/2: 437954  R>1/2: 89562046  ambiguous_vs_1/2: 0
+  counts R<0.9: 72682404  R>1.1: 821147  not_certified_outside_[0.9,1.1]: 16496449
+selected_intervals_with_start_le_N=261537111
+elapsed_seconds=30.585
