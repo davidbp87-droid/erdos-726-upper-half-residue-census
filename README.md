@@ -1,5 +1,8 @@
 # Erdős Problem #726: exhaustive rationally enclosed census of the upper-half-residue prime reciprocal sum to n ≤ 10⁸
 
+> **Correction / citation update (2026-12-26).** The decade extremes, including n=33,109,155 and n=70,055,123, were already given by Juan Beltran on 24 December 2026 and are cited as his (submission q6hjew). The part attributable to this package is the certified enclosures and counts. Any wording below claiming the census/extremes to 10^8 as new is withdrawn in that respect. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Author:** David Balsa <davidbp87@gmail.com>
 **Date:** 2026-12-25
 **Outcome class:** PARTIAL (finite advance). This does **not** solve Erdős
@@ -30,7 +33,7 @@ We computed a rigorous rational enclosure of `R(n)` for **every**
 (enclosures are exact rational bounds, printed rounded to 15 decimals;
 full output in `census.log`):
 
-- New decade `10⁷ ≤ n < 10⁸`:
+- Decade (extremes already Juan Beltran, 24 Dec 2026; see correction) `10⁷ ≤ n < 10⁸`:
   - minimum of `R` lies in `[0.380005409706775, 0.380005410469945]`,
     attained at the witness `n = 33,109,155` (the upper end is `R`'s
     enclosure at that witness; the lower end is the minimum over the
@@ -143,7 +146,7 @@ Checked before computing, on 2026-12-25:
 - **Zenodo/DataCite:** no deposit for Erdős #726 or this census found.
 - **December 2026 claims:** none found for #726 beyond the items above.
 
-Conclusion: the exhaustive enclosed census to `10⁸` appears new; the
+Conclusion (corrected 2026-12-26): decade extremes incl. n=33,109,155 and 70,055,123 are Juan Beltran's (24 Dec 2026); this package's part is the certified enclosures and counts. The
 `≤ 10⁷` part is a reproduction/control, not claimed as new.
 
 ## Caveats
